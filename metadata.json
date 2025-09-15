@@ -1,0 +1,5 @@
+{
+  "name": "Rass AI Image",
+  "description": "Upload an image to generate a highly detailed prompt for AI image creation. Then, generate the image and use powerful tools to refine it by adding or replacing objects, changing the background, or even swapping faces.",
+  "requestFramePermissions": []
+}
